@@ -1,6 +1,6 @@
 # Azure Virtual Desktop Lab (Terraform)
 
-> **This is a lab, not production.** It models a real AVD deployment pattern so I can practice and demonstrate Azure infrastructure skills. Where something would be different in production, it is called out in [Production considerations](#production-considerations).
+> **This is a lab, based on production from past position.** It models a real AVD deployment pattern so I can show and demonstrate Azure infrastructure skills. Where something would be similar in production.
 
 ## What I'm building
 
